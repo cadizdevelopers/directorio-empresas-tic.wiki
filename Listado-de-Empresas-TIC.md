@@ -44,6 +44,28 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * CIF: B72223050
 * Teléfono: 653 454 838
 
+**Crononauta**
+* Nombre empresa o profesional: Crononauta S.L
+* Descripción: Ofrecemos servicios de definición y gestión de proyectos, desarrollo a medida y administración de sistemas.
+* URL Sitio Web: http://www.crononauta.com
+* E-mail: hola@crononauta.com
+* RRHH e-mail: me.apunto+jerez@crononauta.com
+* Tecnologías: Drupal, Joomla, Symfony2, Django, Administración de sistemas, Amazon Web Services
+* Población: Jerez, Barcelona
+* Provincia: Cádiz, Barcelona
+* Código Postal: 08530
+* CIF: B65494551
+* Teléfono: 93 380 34 33
+
+**Desa4**
+* Nombre empresa o profesional: Desa 4 Software S.L
+* Descripción: Desarrollo web con Drupal.
+* URL Sitio Web: http://www.desa4.com
+* E-mail: info@desa4.com
+* Tecnologías: Drupal, PHP
+* Provincia: Cádiz
+* CIF: B72247505
+
 **Gades IO**
 * Nombre empresa o profesional: Gades IO
 * URL Sitio Web: http://www.gades.io
@@ -54,12 +76,3 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * Código Postal: 11100
 * CIF: ES48903370B
 * Teléfono: 610 223 252
-
-**Desa4**
-* Nombre empresa o profesional: Desa 4 Software S.L
-* Descripción: Desarrollo web con Drupal.
-* URL Sitio Web: http://www.desa4.com
-* E-mail: info@desa4.com
-* Tecnologías: Drupal, PHP
-* Provincia: Cádiz
-* CIF: B72247505
