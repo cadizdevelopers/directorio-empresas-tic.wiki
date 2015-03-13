@@ -20,7 +20,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 3. "Tecnologías" es una lista de palabras separadas por comas. Ej: PHP, MySql, iOS, Android
 
 ## Listado
-
+**47 Degrees**
 * Nombre empresa o profesional: 47 Degrees España S.L
 * Descripción: 47 Degrees is a global consulting firm with a focus on software development
 * URL Sitio Web: http://www.47deg.com
@@ -32,7 +32,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * CIF: B72199011
 * Teléfono: 956 880 008
 
-
+**Gades IO**
 * Nombre empresa o profesional: Gades IO
 * URL Sitio Web: http://www.gades.io
 * E-mail: hello@gades.io
