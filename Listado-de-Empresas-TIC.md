@@ -21,3 +21,14 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 
 ## Listado
 
+* Nombre empresa o profesional: 47 Degrees España S.L
+* Descripción: 47 Degrees is a global consulting firm with a focus on software development
+* URL Sitio Web: http://www.47deg.com
+* E-mail: hello@47deg.com
+* Tecnologías: Scala, Akka, Play Framework, iOS & Android
+* Población: San Fernando
+* Provincia: Cádiz
+* Código Postal: 11007
+* CIF: B72199011
+* Teléfono: 956 880 008
+
