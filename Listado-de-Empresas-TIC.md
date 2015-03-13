@@ -21,7 +21,8 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 3. "Tecnologías" es una lista de palabras separadas por comas. Ej: PHP, MySql, iOS, Android
 
 ## Listado
-**47 Degrees**
+
+### 47 Degrees
 * Nombre empresa o profesional: 47 Degrees España S.L
 * Descripción: 47 Degrees is a global consulting firm with a focus on software development
 * URL Sitio Web: http://www.47deg.com
@@ -33,7 +34,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * CIF: B72199011
 * Teléfono: 956 880 008
 
-**Amphora Nuevas Tecnologías (redAlumnos)**
+### Amphora Nuevas Tecnologías (redAlumnos)
 * Nombre empresa o profesional: Amphora Nuevas Tecnologías S.L
 * Descripción: Desarrollo de plataformas de formación personalizadas y aplicaciones móviles para centros de formación. Implantación de plataforma de comercio electrónico y pasarelas de pago.
 * URL Sitio Web: http://www.amphora.es
@@ -45,7 +46,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * CIF: B72223050
 * Teléfono: 653 454 838
 
-**Crononauta**
+### Crononauta
 * Nombre empresa o profesional: Crononauta S.L
 * Descripción: Ofrecemos servicios de definición y gestión de proyectos, desarrollo a medida y administración de sistemas.
 * URL Sitio Web: http://www.crononauta.com
@@ -58,7 +59,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * CIF: B65494551
 * Teléfono: 93 380 34 33
 
-**Desa4**
+### Desa4
 * Nombre empresa o profesional: Desa 4 Software S.L
 * Descripción: Desarrollo web con Drupal.
 * URL Sitio Web: http://www.desa4.com
@@ -67,7 +68,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * Provincia: Cádiz
 * CIF: B72247505
 
-**Gades IO**
+### Gades IO
 * Nombre empresa o profesional: Gades IO
 * URL Sitio Web: http://www.gades.io
 * E-mail: hello@gades.io
