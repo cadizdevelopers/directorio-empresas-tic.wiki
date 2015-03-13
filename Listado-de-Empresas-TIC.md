@@ -1,5 +1,7 @@
 Edita esta página de wiki y añade tu empresa al final de la misma.
 
+Si en este momento no dispones de todos los datos puedes añadir solo el nombre de la empresa al [listado corto](Listado_Corto)
+
 ## Plantilla para añadir tu empresa
 
 * Nombre empresa o profesional: Acme Corp.
