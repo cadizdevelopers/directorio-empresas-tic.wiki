@@ -1,6 +1,6 @@
 Edita esta página de wiki y añade tu empresa al final de la misma.
 
-## Plantilla para añadir tu entrada al [Listado](Listado_Empresas)
+## Plantilla para añadir tu empresa
 
 * Nombre empresa o profesional: Acme Corp.
 * Descripción:
