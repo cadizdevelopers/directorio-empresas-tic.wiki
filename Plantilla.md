@@ -1,4 +1,4 @@
-## Plantilla para añadir tu entrada al [Listado](Listado_Empresas)
+## Plantilla para añadir tu entrada al [Listado](Listado-de-Empresas-TIC)
 
 * Nombre empresa o profesional: Acme Corp.
 * Descripción:
