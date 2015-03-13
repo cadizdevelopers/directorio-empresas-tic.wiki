@@ -4,6 +4,7 @@
 * Descripción:
 * URL Sitio Web:
 * E-mail:
+* RRHH e-mail:
 * Tecnologías: 
 * Población: 
 * Provincia:
