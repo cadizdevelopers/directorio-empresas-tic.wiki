@@ -8,6 +8,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * Descripción:
 * URL Sitio Web:
 * E-mail:
+* RRHH e-mail:
 * Tecnologías: 
 * Población: 
 * Provincia:
