@@ -32,3 +32,13 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * CIF: B72199011
 * Teléfono: 956 880 008
 
+
+* Nombre empresa o profesional: Gades IO
+* URL Sitio Web: http://www.gades.io
+* E-mail: hello@gades.io
+* Tecnologías: Typesafe Stack (Scala, Akka, Play), Spark, Alfresco
+* Población: San Fernando
+* Provincia: Cádiz
+* Código Postal: 11100
+* CIF: ES48903370B
+* Teléfono: 610 223 252
