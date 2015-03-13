@@ -36,11 +36,11 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 
 ### Amphora Nuevas Tecnologías (redAlumnos)
 * Nombre empresa o profesional: Amphora Nuevas Tecnologías S.L
-* Descripción: Desarrollo de plataformas de formación personalizadas y aplicaciones móviles para centros de formación. Implantación de plataforma de comercio electrónico y pasarelas de pago.
+* Descripción: Desarrollo de plataformas de formación personalizadas, plataformas para webinarios y aplicaciones móviles para centros de formación. Implantación de plataformas para comercio electrónico y pasarelas de pago.
 * URL Sitio Web: http://www.amphora.es
 * E-mail: info @ amphora . es
 * RRHH E-mail: javier . fuentes @ amphora . es
-* Tecnologías: PHP, JS, Java, iOS & Android
+* Tecnologías: PHP, JS, Kohana, Java, E-commerce, Amazon Web Services, Android
 * Población: Cádiz
 * Provincia: Cádiz
 * Código Postal: 11009
