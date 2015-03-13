@@ -50,7 +50,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * URL Sitio Web: http://www.crononauta.com
 * E-mail: hola@crononauta.com
 * RRHH e-mail: me.apunto+jerez@crononauta.com
-* Tecnologías: Drupal, Joomla, Symfony2, Django, Administración de sistemas, Amazon Web Services
+* Tecnologías: Drupal, Joomla, Symfony2, Django, JS, Administración de sistemas, Amazon Web Services
 * Población: Jerez, Barcelona
 * Provincia: Cádiz, Barcelona
 * Código Postal: 08530
