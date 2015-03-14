@@ -79,3 +79,15 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 * Código Postal: 11100
 * CIF: ES48903370B
 * Teléfono: 610 223 252
+
+### Aleteo Digital
+* Nombre empresa o profesional: Aleteo Digital
+* Descripción: Ofrecemos servicios de desarrollo móvil a medida, App Marketing para promocionar tu App y desarrollo y ejecución del plan de Marketing Online para tu negocio o producto.
+* URL Sitio Web: http://www.aleteodigital.com
+* E-mail: info@aleteodigital.com
+* Tecnologías: iOS, Android, Marketing Online, App Marketing
+* Población: Cádiz
+* Provincia: Cádiz
+* Código Postal: 11010
+* CIF: 76082813D
+* Teléfono: 601 083 809
