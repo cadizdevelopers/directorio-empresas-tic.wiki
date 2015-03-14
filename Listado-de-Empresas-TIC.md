@@ -82,7 +82,7 @@ Si en este momento no dispones de todos los datos puedes añadir solo el nombre 
 
 ### Aleteo Digital
 * Nombre empresa o profesional: Aleteo Digital
-* Descripción: Ofrecemos servicios de desarrollo móvil a medida, App Marketing para promocionar tu App y desarrollo y ejecución del plan de Marketing Online para tu negocio o producto.
+* Descripción: Ofrecemos servicios de desarrollo móvil a medida, app marketing para promocionar tu app y desarrollo y ejecución del plan de marketing online para tu negocio o producto.
 * URL Sitio Web: http://www.aleteodigital.com
 * E-mail: info@aleteodigital.com
 * Tecnologías: iOS, Android, Marketing Online, App Marketing
